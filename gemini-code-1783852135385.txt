@@ -1,0 +1,37 @@
+Act as an expert front-end web developer. Build a complete, modern, and visually appealing single-page website for a clothing shop named "Aaradhya Ladies Fashion". 
+
+Deliver the entire website inside a single index.html file containing all HTML, embedded CSS for styling, and any necessary JavaScript.
+
+Website Requirements & Structure:
+1. Navigation Bar (Sticky/Fixed at the top):
+   - Include the shop name "Aaradhya Ladies Fashion" as the logo/brand on the left.
+   - Include clickable navigation links on the right: Home, About, Staff, Variety, Contact.
+   - These links must be smoothly clickable anchors that jump to their respective sections on the page.
+
+2. Home Section (Hero Banner):
+   - A beautiful introductory section with a large heading: "Welcome to Aaradhya Ladies Fashion".
+   - A subheading showcasing the style essence (e.g., "Where Elegance Meets Trend").
+   - A placeholder image for the shop photo. Use a high-quality placeholder URL like `https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200` so it looks professional immediately.
+   - A "Explore Collection" call-to-action button.
+
+3. About Section:
+   - Provide clean, professional shop information explaining that Aaradhya Ladies Fashion offers premium, trendy, and traditional clothing for women, focusing on quality fabrics and exceptional styles.
+
+4. Staff Section:
+   - Create a clean grid layout showing 2-3 placeholder staff members (e.g., Owner/Lead Designer, Store Manager) with placeholder avatar images, names, and titles.
+
+5. Variety Section (Products):
+   - A visually rich grid showcasing different clothing categories (Varieties) like Traditional Wear, Western Wear, Ethnic Kurtis, and Accessories. 
+   - Use distinct Unsplash placeholder image URLs for each category to make it look like a real shop.
+
+6. Contact Section:
+   - A styled contact form with fields for Name, Email, and Message.
+   - Include mock shop details: Address, Phone Number, and Opening Hours.
+
+Design & Styling Guidelines:
+- Use a modern, elegant color palette suited for a ladies' fashion boutique (e.g., soft pinks, deep burgundies, gold accents, or clean rose gold neutrals alongside crisp white and dark text).
+- Use clean typography (like 'Playfair Display' or 'Poppins' via Google Fonts).
+- Ensure the layout is fully responsive so it looks excellent on both mobile phones and desktop screens.
+- Implement smooth scrolling when navigation links are clicked.
+
+Provide ONLY the complete, valid, and fully-coded HTML file enclosed in a single code block. Do not use external CSS or JS files.
